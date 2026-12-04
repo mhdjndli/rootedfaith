@@ -87,7 +87,7 @@ const schoolJsonLd = {
   url: SITE_URL,
   logo: `${SITE_URL}/icon.svg`,
   image: `${SITE_URL}/og.jpg`,
-  telephone: "+1-613-581-8685",
+  telephone: "+1-613-213-5227",
   email: "admin@rootedfaith.ca",
   address: {
     "@type": "PostalAddress",

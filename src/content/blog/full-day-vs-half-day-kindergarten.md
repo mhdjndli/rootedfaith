@@ -110,4 +110,4 @@ Rooted Faith suits families who want a full, structured Islamic school day for a
 
 For most four- and five-year-olds, full-day kindergarten is the better choice: more time for play, language and early reading, and an easier step into Grade 1. Half-day can be a sensible bridge for a very young or easily tired child. Whichever you choose, the quality of the classroom and the reading you do at home matter as much as the hours.
 
-> **Want to see a full kindergarten day in action?** Book a visit to Rooted Faith's Islamic JK/SK classroom in Nepean and ask us how the day is paced for four-year-olds. [Submit an inquiry](/inquiry), or call us at 613-581-8685.
+> **Want to see a full kindergarten day in action?** Book a visit to Rooted Faith's Islamic JK/SK classroom in Nepean and ask us how the day is paced for four-year-olds. [Submit an inquiry](/inquiry), or call us at 613-213-5227.

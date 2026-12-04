@@ -143,4 +143,4 @@ The child care expense deduction can help kindergarten families, but only for re
 - **A tax professional.** A preparer or accountant can review your receipts and the facts of your program.
 - **Free tax clinics.** If you have a modest income and a simple tax situation, the CRA's [Community Volunteer Income Tax Program](https://www.canada.ca/en/revenue-agency/services/tax/individuals/community-volunteer-income-tax-program.html) may prepare your return for free.
 
-> **Choosing a kindergarten for next September?** [Submit an inquiry and book a visit](/inquiry) to see Rooted Faith's JK/SK classroom in Nepean and get every fee in writing. Prefer to talk first? Call us at 613-581-8685.
+> **Choosing a kindergarten for next September?** [Submit an inquiry and book a visit](/inquiry) to see Rooted Faith's JK/SK classroom in Nepean and get every fee in writing. Prefer to talk first? Call us at 613-213-5227.

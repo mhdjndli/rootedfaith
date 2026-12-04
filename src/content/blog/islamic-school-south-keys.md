@@ -104,4 +104,4 @@ Rooted Faith is a good fit for South Keys, Hunt Club, Heron Gate and Alta Vista 
 
 It is not the right fit for everyone. We offer preschool, JK and SK only, so you will choose a Grade 1 school after kindergarten. If you want one building from kindergarten to Grade 8, a board school or a full-time Islamic elementary school may suit you better. If your child is 6 or 7, QAF Sunday Camp starts at 8, so a local program such as Albayan may fit sooner. And if a walkable school matters most, your designated board school plus a Saturday or Sunday program is a sensible plan. Weighing this up across neighbourhoods? See our guide for [Gloucester families](/blog/islamic-school-gloucester).
 
-> **See the classroom for yourself.** The best way to judge the commute and the classroom is to visit on a school morning. [Submit an inquiry to book a visit](/inquiry), or call us at 613-581-8685 with your questions.
+> **See the classroom for yourself.** The best way to judge the commute and the classroom is to visit on a school morning. [Submit an inquiry to book a visit](/inquiry), or call us at 613-213-5227 with your questions.

@@ -119,4 +119,4 @@ Rooted Faith may not be the right fit if your child is not yet ready for a full 
 
 A December birthday means your child will start JK young, not that they will struggle. In Ontario, the real choice is usually between starting JK on time or starting SK a year later as the youngest, so think carefully before skipping JK. Focus on sleep, stamina, toileting and gentle separations, ask teachers to judge your child against their age, and choose a classroom that lets young children grow at their own pace.
 
-> **Have a late-birthday child starting school in September 2027?** [Submit an inquiry and book a visit](/inquiry) to see how our JK classroom supports the youngest learners. You can also call us at 613-581-8685 with questions.
+> **Have a late-birthday child starting school in September 2027?** [Submit an inquiry and book a visit](/inquiry) to see how our JK classroom supports the youngest learners. You can also call us at 613-213-5227 with questions.

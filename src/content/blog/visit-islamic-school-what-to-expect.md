@@ -137,4 +137,4 @@ Rooted Faith is a full-day Islamic JK/SK for four- and five-year-olds at 900 Dyn
 
 It is not the right fit if your child is older than kindergarten age, or if a weekday commute to Dynes Rd would be a daily struggle. For children aged 8 to 15, [QAF Sunday Camp](https://qafschool.com/sunday-camp), run by our partner QAF Islamic Academy, runs on Sundays at the same address. If you are still deciding whether a weekday Islamic school is right at all, a visit is the best way to find out. Read more about [our Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa).
 
-> **Ready to see the classroom?** [Submit an inquiry](/inquiry) and we will arrange a visit for you and your child, or call us at 613-581-8685 with any questions first.
+> **Ready to see the classroom?** [Submit an inquiry](/inquiry) and we will arrange a visit for you and your child, or call us at 613-213-5227 with any questions first.

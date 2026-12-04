@@ -132,4 +132,4 @@ Rooted Faith is a good fit if you want close, frequent communication with your c
 
 An Ontario kindergarten report card is a conversation starter, not a grade. Read the Key Learning to see your child's strengths, the Growth to see how far they have come, and the Next Steps to know exactly what to practise. Return the response slip, ask for a meeting when you need one, and keep every report to see the full year of growth.
 
-> **Want a closer view of your child's learning every day?** Visit Rooted Faith's Islamic JK/SK classroom in Nepean and see how we share progress with families. [Submit an inquiry](/inquiry) to book a visit, or call us at 613-581-8685.
+> **Want a closer view of your child's learning every day?** Visit Rooted Faith's Islamic JK/SK classroom in Nepean and see how we share progress with families. [Submit an inquiry](/inquiry) to book a visit, or call us at 613-213-5227.

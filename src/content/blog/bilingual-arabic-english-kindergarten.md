@@ -128,4 +128,4 @@ Rooted Faith Islamic Academy is a full-day Islamic JK/SK for four- and five-year
 
 Rooted Faith suits families who want Arabic to be part of every school day, whether Arabic is spoken at home or not, and who can reach Nepean comfortably. It is not the right fit if your child is outside the 4–5 age range; for ages 2.5 to 4 we run an [Islamic preschool](/islamic-preschool-ottawa), and for ages 8 to 15 the [Sunday Camp](https://qafschool.com/sunday-camp) run by our partner QAF Islamic Academy in the same building includes Arabic reading and writing. Families far from Nepean may be better served by a closer weekday school or a weekend program. When you visit, ask us how Arabic and English are balanced across the day. Read more about [our Islamic kindergarten program](/arabic-kindergarten-ottawa).
 
-> **Want to see Arabic and English in action?** [Submit an inquiry](/inquiry) to book a visit to the JK/SK classroom, or call us at 613-581-8685 with your questions.
+> **Want to see Arabic and English in action?** [Submit an inquiry](/inquiry) to book a visit to the JK/SK classroom, or call us at 613-213-5227 with your questions.

@@ -116,4 +116,4 @@ Rooted Faith Islamic Academy is a full-day Islamic JK/SK for four- and five-year
 
 Rooted Faith suits families who want individual attention inside an Islamic environment, and who can manage a daily commute to Nepean. Tuition is $690 per month for ten months plus a $190 annual resource fee. If your child is outside the 4–5 age range, or private tuition does not fit your budget, a public kindergarten with a weekend Quran program may be the better choice. When you visit, ask us about this year's class size and staffing; we will give you the exact numbers. You can read more about [our Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa).
 
-> **See the classroom for yourself.** [Submit an inquiry](/inquiry) to book a visit, meet the teachers and watch a morning work cycle, or call us at 613-581-8685 with questions.
+> **See the classroom for yourself.** [Submit an inquiry](/inquiry) to book a visit, meet the teachers and watch a morning work cycle, or call us at 613-213-5227 with questions.

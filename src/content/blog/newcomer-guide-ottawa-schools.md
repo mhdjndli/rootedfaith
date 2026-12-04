@@ -146,4 +146,4 @@ It is not the right fit if your child is 6 or older, if you need free school, or
 
 Ottawa schools for newcomers are designed to take your child as they are: any language, any month, any immigration status. Pick a board, gather your documents, register, report vaccines, and lean on your school's Multicultural Liaison Officer. Then decide what your family wants for faith and language, whether that is a public school plus weekend classes or an Islamic kindergarten for the first two years.
 
-> **New to Ottawa with a 4- or 5-year-old?** Come and see the Rooted Faith classroom before you decide. [Submit an inquiry to book a visit](/inquiry), or call us at 613-581-8685 with your questions.
+> **New to Ottawa with a 4- or 5-year-old?** Come and see the Rooted Faith classroom before you decide. [Submit an inquiry to book a visit](/inquiry), or call us at 613-213-5227 with your questions.

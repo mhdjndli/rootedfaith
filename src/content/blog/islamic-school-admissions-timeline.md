@@ -153,4 +153,4 @@ Rooted Faith Islamic Academy offers a full-day Islamic Junior and Senior Kinderg
 
 Rooted Faith fits families with a child born in 2022 or 2023 who want faith and Arabic woven through a full school day, and who can manage a daily drive to Nepean. It is not the right fit for children starting Grade 1 or older, or if a daily commute across the city is unrealistic. For children aged 8 to 15, the [Sunday Camp](https://qafschool.com/sunday-camp) run by our partner QAF Islamic Academy may suit better. Our admissions path is simple: submit an inquiry, then visit with your child. You can read more about [our Islamic JK/SK program](/program).
 
-> **Planning for September 2027?** [Submit an inquiry](/inquiry) to book a visit this fall or winter, or call us at 613-581-8685 with your questions.
+> **Planning for September 2027?** [Submit an inquiry](/inquiry) to book a visit this fall or winter, or call us at 613-213-5227 with your questions.

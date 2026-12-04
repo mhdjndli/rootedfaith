@@ -25,8 +25,8 @@ export default function Footer() {
                 </a>
               </p>
               <p>
-                <a href="tel:+16135818685" className="hover:text-white transition-colors">
-                  +1 613 581 8685
+                <a href="tel:+16132135227" className="hover:text-white transition-colors">
+                  +1 613 213 5227
                 </a>
               </p>
             </div>
@@ -94,7 +94,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="https://wa.me/16135818685" target="_blank" rel="noopener noreferrer" className={linkClass}>
+                <a href="https://wa.me/16132135227" target="_blank" rel="noopener noreferrer" className={linkClass}>
                   WhatsApp
                 </a>
               </li>

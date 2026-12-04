@@ -144,4 +144,4 @@ Rooted Faith is not the right fit if your child is older than 5, if you need car
 
 Knowing how to choose an Islamic kindergarten is mostly about being consistent: the same goals, the same questions and the same scorecard for every school. Weight what matters to you, rule out any school with a deal-breaker, and let your child's reaction on the visit break a tie.
 
-> **Ready to score us yourself?** [Submit an inquiry to book a visit](/inquiry) and bring this checklist, or call us at 613-581-8685.
+> **Ready to score us yourself?** [Submit an inquiry to book a visit](/inquiry) and bring this checklist, or call us at 613-213-5227.

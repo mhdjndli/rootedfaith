@@ -6,7 +6,7 @@ import { MAP_EMBED } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact Us · Islamic School in Ottawa",
   description:
-    "Contact Rooted Faith Islamic Academy: 900 Dynes Rd, Ottawa, ON K2C 3L6 · +1 613 581 8685 · admin@rootedfaith.ca. Submit an inquiry or ask us anything about our Islamic preschool and JK & SK.",
+    "Contact Rooted Faith Islamic Academy: 900 Dynes Rd, Ottawa, ON K2C 3L6 · +1 613 213 5227 · admin@rootedfaith.ca. Submit an inquiry or ask us anything about our Islamic preschool and JK & SK.",
   alternates: { canonical: "/contact" },
 };
 
@@ -56,10 +56,10 @@ export default function Contact() {
                 <div className="text-text-light text-[0.93rem]">
                   <p>
                     <a
-                      href="tel:+16135818685"
+                      href="tel:+16132135227"
                       className="text-orange-dark hover:underline font-medium"
                     >
-                      +1 613 581 8685
+                      +1 613 213 5227
                     </a>
                   </p>
                 </div>

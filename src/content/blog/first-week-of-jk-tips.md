@@ -137,4 +137,4 @@ Rooted Faith is not the right fit if you need care before 8:45 AM or after 4:15 
 
 The first day of kindergarten is a big step, but it does not have to be stressful. Prepare a week ahead, keep the morning calm, say one confident goodbye, and plan a quiet afternoon. Expect a few wobbly days, stay in touch with the teacher, and trust that many children settle into new routines within a few weeks.
 
-> **Starting JK in September 2027?** [Submit an inquiry and book a visit](/inquiry) so your child can see the classroom and meet our team before the first day. Questions first? Call us at 613-581-8685.
+> **Starting JK in September 2027?** [Submit an inquiry and book a visit](/inquiry) so your child can see the classroom and meet our team before the first day. Questions first? Call us at 613-213-5227.

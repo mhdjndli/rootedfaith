@@ -95,4 +95,4 @@ Rooted Faith is a good fit for downtown, Little Italy, Hintonburg and Westboro f
 
 It is probably not the right fit if walking to school is non-negotiable, if you rely only on transit, or if you want one school from JK to Grade 8; we offer preschool, JK and SK only. Children aged 6 and 7 are too young for QAF Sunday Camp, which starts at 8, so the Centretown Mosque program or another weekend school may suit them sooner. If you are in the Glebe or Old Ottawa South, the drive is likely similar in length. Compare it with the Hunt Club route in our [South Keys guide](/blog/islamic-school-south-keys).
 
-> **Come see the classroom.** A 20-minute visit tells you more than any website. [Submit an inquiry to book a visit](/inquiry), or call us at 613-581-8685 with your questions.
+> **Come see the classroom.** A 20-minute visit tells you more than any website. [Submit an inquiry to book a visit](/inquiry), or call us at 613-213-5227 with your questions.

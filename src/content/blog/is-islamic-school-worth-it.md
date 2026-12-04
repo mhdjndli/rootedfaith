@@ -128,4 +128,4 @@ It is not the right fit if your child is 6 or older, if tuition would strain you
 
 Is Islamic school worth it? It depends less on the label and more on the school, the stage and your family's budget. Put real numbers on the cost, be clear about what you want your child to gain, and visit before you decide. For many families, the early years are when the trade is clearest.
 
-> **Want to see if it is worth it for your child?** Spend a morning in a Rooted Faith classroom and ask us anything. [Submit an inquiry to book a visit](/inquiry), or call us at 613-581-8685.
+> **Want to see if it is worth it for your child?** Spend a morning in a Rooted Faith classroom and ask us anything. [Submit an inquiry to book a visit](/inquiry), or call us at 613-213-5227.

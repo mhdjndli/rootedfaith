@@ -137,4 +137,4 @@ Rooted Faith is **not** the right fit if you need a school that continues past S
 
 Private kindergarten in Ottawa can be worth the cost when it gives your child something you truly value: a faith-centred day, a language, a teaching approach or a smaller class. Because the province does not inspect private elementary schools, compare the full annual cost, ask the same questions everywhere, and visit on a normal school day. Choose the school where your child will feel safe, known and excited to learn.
 
-> **Ready to see a private Islamic kindergarten in action?** [Submit an inquiry and book a visit](/inquiry) to Rooted Faith in Nepean. You will see a real JK/SK morning and get every fee in writing. Prefer to chat first? Call us at 613-581-8685.
+> **Ready to see a private Islamic kindergarten in action?** [Submit an inquiry and book a visit](/inquiry) to Rooted Faith in Nepean. You will see a real JK/SK morning and get every fee in writing. Prefer to chat first? Call us at 613-213-5227.

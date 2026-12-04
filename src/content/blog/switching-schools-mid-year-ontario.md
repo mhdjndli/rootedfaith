@@ -124,4 +124,4 @@ Rooted Faith Islamic Academy is a full-day Islamic Junior and Senior Kindergarte
 
 Rooted Faith can be a good fit mid-year if your child is in JK or SK, you live within a reasonable drive of Nepean, and you want faith and Arabic woven through the whole day. It is not the right fit if your child is in Grade 1 or above, or if a daily drive to Dynes Rd is unrealistic. For older children aged 8 to 15, the [Sunday Camp](https://qafschool.com/sunday-camp) run by our partner QAF Islamic Academy may be a better route. Whether a mid-year spot is available depends on current space, so ask us directly and we will give you a straight answer. You can read more about [our Islamic JK/SK program](/program).
 
-> **Thinking about a mid-year move?** [Submit an inquiry](/inquiry) to check current availability and book a visit with your child, or call us at 613-581-8685 with your questions.
+> **Thinking about a mid-year move?** [Submit an inquiry](/inquiry) to check current availability and book a visit with your child, or call us at 613-213-5227 with your questions.

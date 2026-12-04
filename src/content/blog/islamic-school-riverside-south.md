@@ -88,4 +88,4 @@ Rooted Faith is a good fit if your child is 4 or 5, you are comfortable with a 1
 
 Rooted Faith may not be the best fit if you need extended care, if you prefer a school you can walk to, or if your child needs a program beyond SK. Albushra in Barrhaven or a school on the east side may suit Findlay Creek families who want one school for several years. For children aged 8 to 15, the [Sunday Camp](https://qafschool.com/sunday-camp) run by our partner QAF Islamic Academy in the same building may be the easier fit, and it is a good way to see if our [Islamic JK/SK program](/program) suits a younger sibling too.
 
-> **Come and see the classroom.** If you live in Riverside South, Findlay Creek or Manotick and have a 4- or 5-year-old, [submit an inquiry to book a visit](/inquiry) to Rooted Faith at 900 Dynes Rd. You can also call us at 613-581-8685 with questions.
+> **Come and see the classroom.** If you live in Riverside South, Findlay Creek or Manotick and have a 4- or 5-year-old, [submit an inquiry to book a visit](/inquiry) to Rooted Faith at 900 Dynes Rd. You can also call us at 613-213-5227 with questions.

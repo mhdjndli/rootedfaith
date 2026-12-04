@@ -100,4 +100,4 @@ Rooted Faith is a strong fit if your child is 4 or 5, you are comfortable with a
 
 Rooted Faith is probably not right if you want to walk to school, if you need care outside 8:45 AM to 4:15 PM, or if you want one school from JK to Grade 6 or beyond. In that case, Albushra in Barrhaven or one of the K–8 schools in Nepean may be a better match. For older children, the [weekend Islamic schools in Ottawa](https://qafschool.com/blog/weekend-islamic-schools-ottawa) guide and QAF Sunday Camp are good places to start.
 
-> **See Rooted Faith before you decide.** If you live in Barrhaven and have a 4- or 5-year-old, [submit an inquiry to book a visit](/inquiry) to our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa), then try the drive at drop-off time. You can also call us at 613-581-8685 with questions.
+> **See Rooted Faith before you decide.** If you live in Barrhaven and have a 4- or 5-year-old, [submit an inquiry to book a visit](/inquiry) to our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa), then try the drive at drop-off time. You can also call us at 613-213-5227 with questions.

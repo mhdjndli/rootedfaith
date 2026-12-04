@@ -483,7 +483,7 @@ export const guidePosts: BlogPost[] = [
       { q: "Should I bring my child to a school tour?", a: "Yes, for at least part of the visit. Seeing the classroom helps a young child feel ready for September, and watching how staff greet your child tells you a lot about the school. If your child is easily overwhelmed, visit alone first and bring them back for a shorter second visit." },
       { q: "What should I wear or bring to a school visit?", a: "Comfortable, modest clothing is fine; there is no dress code for parents. Bring a short list of questions, a notebook or phone for notes, and your child's birth year and any health or allergy information you want to discuss. Some families also bring the other parent or a grandparent who will help with drop-off." },
       { q: "Is it rude to visit several schools before deciding?", a: "Not at all. Schools expect families to compare options, and a good school will be comfortable with that. Visiting two to four schools is common and helps you see what is normal and what stands out." },
-      { q: "How do I book a visit at Rooted Faith in Ottawa?", a: "Submit an inquiry through the Rooted Faith Islamic Academy website, and the team will follow up to arrange a time for you and your child to visit the JK/SK classroom at 900 Dynes Rd in Nepean. You can also call 613-581-8685 with questions before booking." },
+      { q: "How do I book a visit at Rooted Faith in Ottawa?", a: "Submit an inquiry through the Rooted Faith Islamic Academy website, and the team will follow up to arrange a time for you and your child to visit the JK/SK classroom at 900 Dynes Rd in Nepean. You can also call 613-213-5227 with questions before booking." },
     ],
   },
   {

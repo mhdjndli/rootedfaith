@@ -115,4 +115,4 @@ It is not the right fit if your child is 6 or 7, if you need free school, or if 
 
 Ottawa is one of the easier Canadian cities for Arab families to settle in: a large Arabic-speaking community, free schools that accommodate faith, and real options for Arabic and Quran. The key is to be intentional. Understand the play-based approach, choose a clear plan for Arabic, decide where faith fits in the week, and build a relationship with your child's teacher early.
 
-> **Have a 4- or 5-year-old?** Visit Rooted Faith and hear Arabic and Quran in a real Ottawa classroom. [Submit an inquiry to book a visit](/inquiry), or call us at 613-581-8685 with your questions.
+> **Have a 4- or 5-year-old?** Visit Rooted Faith and hear Arabic and Quran in a real Ottawa classroom. [Submit an inquiry to book a visit](/inquiry), or call us at 613-213-5227 with your questions.

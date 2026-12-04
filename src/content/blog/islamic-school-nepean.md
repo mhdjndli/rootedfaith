@@ -108,4 +108,4 @@ Rooted Faith is a good fit if your child is turning 4 or 5, you live within roug
 
 Rooted Faith is probably not the right fit if you need care before 8:45 AM or after 4:15 PM, or if you want one school through Grade 8. In that case, one of the K–8 or K–12 schools above may suit you better. For children aged 2.5 to 4, see our [Islamic preschool in Ottawa](/islamic-preschool-ottawa); for children aged 8 to 15, the [Sunday Camp](https://qafschool.com/sunday-camp) run by our partner QAF Islamic Academy may be the better match.
 
-> **Visit Rooted Faith in Nepean.** If you have a 4- or 5-year-old and live in Nepean, the best next step is to see the classroom in person. [Submit an inquiry to book a visit](/inquiry) to our [Islamic JK/SK program in Ottawa](/program) at 900 Dynes Rd, or call us at 613-581-8685 with your questions.
+> **Visit Rooted Faith in Nepean.** If you have a 4- or 5-year-old and live in Nepean, the best next step is to see the classroom in person. [Submit an inquiry to book a visit](/inquiry) to our [Islamic JK/SK program in Ottawa](/program) at 900 Dynes Rd, or call us at 613-213-5227 with your questions.

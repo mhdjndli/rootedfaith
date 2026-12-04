@@ -104,4 +104,4 @@ Rooted Faith can be a strong fit for families in Hull, the Plateau or Aylmer who
 
 It is not the right fit if the daily bridge crossing would be stressful, if you live in the east of Gatineau or Buckingham, or if you want your child in French-language schooling from the start. It is also not the answer if you need one school from kindergarten through Grade 6; we offer preschool, JK and SK only. In those cases, a Quebec school plus the CIO or Al-Ihsane on weekends is the sensible plan, with QAF Islamic Academy's Sunday Camp as an option once your child turns 8.
 
-> **Do a trial run.** Time the drive from your door on a weekday morning, then come and see the classroom. [Submit an inquiry to book a visit](/inquiry), or call us at 613-581-8685 with your questions.
+> **Do a trial run.** Time the drive from your door on a weekday morning, then come and see the classroom. [Submit an inquiry to book a visit](/inquiry), or call us at 613-213-5227 with your questions.

@@ -158,4 +158,4 @@ Rooted Faith suits families looking for a calm, Montessori-inspired Islamic kind
 
 The best kindergarten supply list is about independence, not stationery. Send a backpack, lunch bag and containers your child can manage, indoor shoes, a spare set of clothes and weather-ready outdoor gear, all clearly labelled. Keep snacks nut-free and halal, wait for the school's own list before buying classroom supplies, and practise with everything before the first day.
 
-> **Planning for September 2027?** Visit Rooted Faith's Islamic JK/SK classroom in Nepean, see the daily routines, and ask us anything. [Submit an inquiry](/inquiry) to book a visit, or call us at 613-581-8685.
+> **Planning for September 2027?** Visit Rooted Faith's Islamic JK/SK classroom in Nepean, see the daily routines, and ask us anything. [Submit an inquiry](/inquiry) to book a visit, or call us at 613-213-5227.

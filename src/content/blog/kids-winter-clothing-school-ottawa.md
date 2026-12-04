@@ -150,4 +150,4 @@ Rooted Faith suits families who want a full-day, Montessori-inspired Islamic kin
 
 The best winter clothes for kindergarten in Ottawa are warm, waterproof, labelled and easy for your child to manage alone. Start with bib snow pants and a coat, insulated boots with room to wiggle, two pairs of waterproof mitts, a toque and a neck warmer. Practise the dressing routine at home, check sizes in January, and send a spare set of dry clothes all season.
 
-> **Thinking about kindergarten for September 2027?** Visit Rooted Faith's Islamic JK/SK classroom in Nepean and ask us anything about daily routines. [Submit an inquiry](/inquiry) to book a visit, or call us at 613-581-8685.
+> **Thinking about kindergarten for September 2027?** Visit Rooted Faith's Islamic JK/SK classroom in Nepean and ask us anything about daily routines. [Submit an inquiry](/inquiry) to book a visit, or call us at 613-213-5227.

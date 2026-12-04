@@ -109,4 +109,4 @@ Rooted Faith suits families who want structure and early literacy without long s
 
 The play-based vs academic kindergarten debate is mostly a false choice. Four- and five-year-olds learn best when educators plan playful, hands-on experiences and also teach early reading and math directly, in short, lively lessons. Choose the school where you see children busy, talking and moving, and where the teacher can clearly explain how your child will learn to read.
 
-> **See a balanced kindergarten morning for yourself.** Book a visit to our Islamic JK/SK classroom in Nepean and watch the morning work cycle in action. [Submit an inquiry](/inquiry) to choose a time, or call us at 613-581-8685 with questions.
+> **See a balanced kindergarten morning for yourself.** Book a visit to our Islamic JK/SK classroom in Nepean and watch the morning work cycle in action. [Submit an inquiry](/inquiry) to choose a time, or call us at 613-213-5227 with questions.

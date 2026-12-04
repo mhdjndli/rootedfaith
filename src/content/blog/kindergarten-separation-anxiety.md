@@ -164,4 +164,4 @@ Rooted Faith's kindergarten is for children aged 4 and 5 (younger children aged 
 
 Kindergarten separation anxiety is normal, usually temporary, and very manageable. Practise short separations, use the same short goodbye every day, leave confidently, return exactly when you promised, and praise every brave step. Work with the teacher, use duas as comfort, and get extra help if worry starts to take over daily life.
 
-> **Want to see how our classroom helps new children settle?** [Submit an inquiry and book a visit](/inquiry) so your child can meet the teacher and see the room before the first day. You can also call us at 613-581-8685.
+> **Want to see how our classroom helps new children settle?** [Submit an inquiry and book a visit](/inquiry) so your child can meet the teacher and see the room before the first day. You can also call us at 613-213-5227.

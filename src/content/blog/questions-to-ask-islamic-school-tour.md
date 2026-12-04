@@ -147,4 +147,4 @@ It is not the right fit if your child is older than 5, if you need a free progra
 
 A school tour is your best chance to see past the brochure. Bring a short list of the questions to ask on a school tour that matter most to you, watch the children as closely as you listen to the adults, and get every fee and policy in writing. Then compare schools on the same terms and choose the one that fits your child and your family.
 
-> **Ready to put these questions to us?** [Submit an inquiry to book a visit](/inquiry) and see a Rooted Faith morning in action, or call us at 613-581-8685.
+> **Ready to put these questions to us?** [Submit an inquiry to book a visit](/inquiry) and see a Rooted Faith morning in action, or call us at 613-213-5227.

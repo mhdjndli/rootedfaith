@@ -121,4 +121,4 @@ It may not suit you if your child is older than 5, if a daily drive to Nepean ne
 
 An Arabic immersion kindergarten gives young children something a weekly class cannot: hours of meaningful Arabic every day, at the age when they absorb language most naturally. The research on immersion in Canada is encouraging about English outcomes, and the main ingredients are easy to check on a visit: lots of real Arabic, warm and fluent teachers, playful routines, and a program that still covers Ontario's kindergarten expectations.
 
-> **See Arabic immersion in action.** Visit our JK/SK classroom at 900 Dynes Rd and watch a morning work cycle for yourself. [Submit an inquiry to book a visit](/inquiry), or call us at 613-581-8685 with your questions.
+> **See Arabic immersion in action.** Visit our JK/SK classroom at 900 Dynes Rd and watch a morning work cycle for yourself. [Submit an inquiry to book a visit](/inquiry), or call us at 613-213-5227 with your questions.
