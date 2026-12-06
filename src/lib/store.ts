@@ -185,29 +185,41 @@ Rooted Faith Islamic Academy Admissions`,
 ];
 
 // -------------------- backend selection --------------------
-// Postgres is used whenever DATABASE_URL is set (Railway provides it
-// automatically). Otherwise we fall back to a local JSON file so
-// development without a database still works.
+// Postgres is used whenever DATABASE_URL is set. Otherwise we fall back
+// to a local JSON file so development without a database still works.
+// Never run production on the file fallback: the container's disk is
+// wiped on every deploy.
 
 const DATABASE_URL = process.env.DATABASE_URL;
 export const USE_PG = Boolean(DATABASE_URL);
 
+// Rooted Faith shares a Postgres database with QAF's site, and both sites
+// use the same table names. Every Rooted Faith table therefore lives in
+// its own schema, so neither site can see or change the other's data.
+const DB_SCHEMA = process.env.DATABASE_SCHEMA || "rootedfaith";
+if (!/^[a-z_][a-z0-9_]{0,62}$/.test(DB_SCHEMA)) {
+  throw new Error(`DATABASE_SCHEMA "${DB_SCHEMA}" is not a valid schema name`);
+}
+
 // -------------------- Postgres backend --------------------
 
-type GlobalWithPool = typeof globalThis & { __qafPgPool?: Pool };
+type GlobalWithPool = typeof globalThis & { __rfPgPool?: Pool };
 
 function getPool(): Pool {
   const g = globalThis as GlobalWithPool;
-  if (!g.__qafPgPool) {
-    g.__qafPgPool = new Pool({
+  if (!g.__rfPgPool) {
+    g.__rfPgPool = new Pool({
       connectionString: DATABASE_URL,
+      // Every connection resolves unqualified table names in our schema
+      // only, never in public (where QAF's tables are).
+      options: `-c search_path=${DB_SCHEMA}`,
       ssl:
         process.env.PGSSLMODE === "disable"
           ? undefined
           : { rejectUnauthorized: false },
     });
   }
-  return g.__qafPgPool;
+  return g.__rfPgPool;
 }
 
 let pgReady: Promise<void> | null = null;
@@ -216,6 +228,19 @@ function ensurePg(): Promise<void> {
   if (!pgReady) {
     pgReady = (async () => {
       const pool = getPool();
+      await pool.query(`CREATE SCHEMA IF NOT EXISTS ${DB_SCHEMA}`);
+      // If the search_path option were ever dropped (by a connection
+      // pooler, say), unqualified names would land in public, mixing our
+      // data into QAF's tables. Refuse to run rather than risk that.
+      const { rows: schemaRows } = await pool.query<{ schema: string | null }>(
+        `SELECT current_schema() AS schema`,
+      );
+      const active = schemaRows[0]?.schema;
+      if (active !== DB_SCHEMA) {
+        throw new Error(
+          `Database is using schema "${active}" instead of "${DB_SCHEMA}"; refusing to read or write so QAF's tables stay untouched`,
+        );
+      }
       await pool.query(`
         CREATE TABLE IF NOT EXISTS inquiries (
           id UUID PRIMARY KEY,

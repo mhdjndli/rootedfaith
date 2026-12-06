@@ -1,5 +1,6 @@
-import { NextResponse } from "next/server";
+import { NextResponse, after } from "next/server";
 import { addInquiry, isProgramChoice, type InquirySource } from "@/lib/store";
+import { sendInquiryNotification } from "@/lib/notify";
 
 const SOURCES: InquirySource[] = [
   "Google Search",
@@ -68,6 +69,10 @@ export async function POST(req: Request) {
     source,
     program,
   });
+
+  // Email the school a copy once the family has their confirmation, so a
+  // slow or failing email never holds up or breaks the form.
+  after(() => sendInquiryNotification(inquiry));
 
   return NextResponse.json({ id: inquiry.id }, { status: 201 });
 }

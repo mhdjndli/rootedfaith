@@ -1,5 +1,16 @@
 # Rooted Faith Islamic Academy website (rootedfaith.ca)
 
+## Railway variables
+
+| Variable | Purpose |
+|---|---|
+| `DATABASE_URL` | Postgres connection. **Required in production**: without it, inquiries are saved to the container's disk, which every deploy wipes. Rooted Faith shares QAF's database. |
+| `DATABASE_SCHEMA` | Optional, default `rootedfaith`. All of this site's tables live in this schema, apart from QAF's tables in `public`. |
+| `ADMIN_PASSWORD` | Admin sign-in. Required in production. |
+| `RESEND_API_KEY` | Emails the school a copy of every website inquiry. |
+| `INQUIRY_EMAIL_TO` | Optional, comma-separated. Defaults to rootedfaithia@hotmail.com. |
+| `INQUIRY_EMAIL_FROM` | Optional. Defaults to Resend's test sender, which only delivers to the Resend account's own email. After verifying rootedfaith.ca in Resend, set e.g. `Rooted Faith Website <inquiries@rootedfaith.ca>`. |
+
 ## Getting Started
 
 First, run the development server:
