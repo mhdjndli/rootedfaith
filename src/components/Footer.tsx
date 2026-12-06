@@ -20,8 +20,8 @@ export default function Footer() {
               <p>900 Dynes Rd</p>
               <p>Ottawa, ON K2C 3L6</p>
               <p className="mt-2">
-                <a href="mailto:rootedfaithia@gmail.com" className="hover:text-white transition-colors">
-                  rootedfaithia@gmail.com
+                <a href="mailto:rootedfaithia@hotmail.com" className="hover:text-white transition-colors">
+                  rootedfaithia@hotmail.com
                 </a>
               </p>
               <p>
@@ -89,8 +89,8 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <a href="mailto:rootedfaithia@gmail.com" className={linkClass}>
-                  rootedfaithia@gmail.com
+                <a href="mailto:rootedfaithia@hotmail.com" className={linkClass}>
+                  rootedfaithia@hotmail.com
                 </a>
               </li>
               <li>

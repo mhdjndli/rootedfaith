@@ -39,7 +39,7 @@ export default function Admissions() {
               {
                 num: "1",
                 title: "Inquire",
-                text: "Submit our short inquiry form or email rootedfaithia@gmail.com. We\u2019ll respond within two business days.",
+                text: "Submit our short inquiry form or email rootedfaithia@hotmail.com. We\u2019ll respond within two business days.",
               },
               {
                 num: "2",
@@ -124,8 +124,8 @@ export default function Admissions() {
                 <p>+ $190 resource fee = <strong className="text-orange-dark text-lg">$7,090/year</strong></p>
                 <p className="text-sm mt-3">
                   Sibling discount available. Contact{" "}
-                  <a href="mailto:rootedfaithia@gmail.com" className="text-orange-dark hover:underline">
-                    rootedfaithia@gmail.com
+                  <a href="mailto:rootedfaithia@hotmail.com" className="text-orange-dark hover:underline">
+                    rootedfaithia@hotmail.com
                   </a>{" "}
                   for details.
                 </p>
@@ -181,10 +181,10 @@ export default function Admissions() {
               Submit Inquiry &rarr;
             </Link>
             <a
-              href="mailto:rootedfaithia@gmail.com"
+              href="mailto:rootedfaithia@hotmail.com"
               className="inline-block border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white/10 transition-all"
             >
-              rootedfaithia@gmail.com
+              rootedfaithia@hotmail.com
             </a>
           </div>
         </div>

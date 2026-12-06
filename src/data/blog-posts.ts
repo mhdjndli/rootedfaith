@@ -367,7 +367,7 @@ const corePosts: BlogPost[] = [
       },
       {
         q: "When is tuition due and how do payments work?",
-        a: "Tuition is billed on the 1st of each month from September to June. The $190 resource fee is due once per school year at enrollment. If you have questions about the payment schedule, contact us at rootedfaithia@gmail.com or 613-213-5227 and we will walk you through it.",
+        a: "Tuition is billed on the 1st of each month from September to June. The $190 resource fee is due once per school year at enrollment. If you have questions about the payment schedule, contact us at rootedfaithia@hotmail.com or 613-213-5227 and we will walk you through it.",
       },
     ],
   },

@@ -88,7 +88,7 @@ const schoolJsonLd = {
   logo: `${SITE_URL}/icon.svg`,
   image: `${SITE_URL}/og.jpg`,
   telephone: "+1-613-213-5227",
-  email: "rootedfaithia@gmail.com",
+  email: "rootedfaithia@hotmail.com",
   address: {
     "@type": "PostalAddress",
     streetAddress: "900 Dynes Rd",
