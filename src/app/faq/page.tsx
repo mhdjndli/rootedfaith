@@ -82,10 +82,10 @@ export default function FAQ() {
               Submit Inquiry &rarr;
             </a>
             <a
-              href="mailto:admin@rootedfaith.ca"
+              href="mailto:rootedfaithia@gmail.com"
               className="inline-block border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white/10 transition-all"
             >
-              admin@rootedfaith.ca
+              rootedfaithia@gmail.com
             </a>
           </div>
         </div>

@@ -1094,7 +1094,7 @@ function EcoleIslamiqueOttawaContent() {
 
       <BH2>Venez nous visiter</BH2>
       <BP>
-        La meilleure façon de connaître Rooted Faith est de visiter une classe. Nous acceptons les demandes toute l&rsquo;année, mais les places sont limitées : mieux vaut s&rsquo;inscrire tôt. Vous pouvez aussi nous écrire à admin@rootedfaith.ca ou nous appeler au 613-213-5227.
+        La meilleure façon de connaître Rooted Faith est de visiter une classe. Nous acceptons les demandes toute l&rsquo;année, mais les places sont limitées : mieux vaut s&rsquo;inscrire tôt. Vous pouvez aussi nous écrire à rootedfaithia@gmail.com ou nous appeler au 613-213-5227.
       </BP>
 
       <BCallout>

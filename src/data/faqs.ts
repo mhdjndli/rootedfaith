@@ -98,7 +98,7 @@ export const faqData: FAQCategory[] = [
       },
       {
         q: "Do you offer sibling discounts or financial aid?",
-        a: "Yes, we offer a sibling discount for families with more than one child enrolled. Contact admin@rootedfaith.ca for details.",
+        a: "Yes, we offer a sibling discount for families with more than one child enrolled. Contact rootedfaithia@gmail.com for details.",
       },
       {
         q: "When should I apply?",
